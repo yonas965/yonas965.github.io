@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.yonas965.twa",
+    "sha256_cert_fingerprints": ["EB:F2:29:08:05:92:FC:CC:F6:E2:FD:59:26:2C:F0:AE:30:CA:EF:9B:71:BC:5C:06:5D:8C:F7:EA:D3:1B:F4:74"]
+  }
+}]
